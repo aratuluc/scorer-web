@@ -1,0 +1,38 @@
+# Ignore the virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Ignore .env files that store sensitive data
+.env
+
+# Ignore logs
+*.log
+
+# Ignore IDE and editor config files (VSCode, PyCharm, etc.)
+.vscode/
+.idea/
+.DS_Store
+
+# Ignore coverage reports
+.coverage
+
+# Ignore individual inputs
+/data/*
+sysvars.py
+temporary_tools/auto_scraper.py
+test.py
+brave_selenium_profile
+data/name_map.json
+scorer.code-workspace
